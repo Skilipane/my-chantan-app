@@ -1,0 +1,613 @@
+{
+ "v": 1,
+ "at": "2026-12-20T16:09:02.666Z",
+ "incomplete": true,
+ "pendingKeysByLang": {
+  "ar": 0
+ },
+ "a": [
+  {
+   "path": "src/components/Navbar.tsx",
+   "reason": "non-jsx-consumer",
+   "snippet": "tx(l.key)",
+   "line": 49
+  },
+  {
+   "path": "src/components/Navbar.tsx",
+   "reason": "non-jsx-consumer",
+   "snippet": "tx(l.key)",
+   "line": 77
+  },
+  {
+   "path": "src/pages/admin/AdminOrders.tsx",
+   "reason": "template-logic",
+   "snippet": "`Commande n° ${o.order_number} : ${STATUS[status]}`",
+   "line": 36
+  },
+  {
+   "path": "src/pages/admin/AdminOrders.tsx",
+   "reason": "template-outside-text-position",
+   "snippet": "Toutes ()",
+   "line": 45
+  },
+  {
+   "path": "src/pages/admin/AdminTexts.tsx",
+   "reason": "template-outside-text-position",
+   "snippet": "Produit :",
+   "line": 20
+  },
+  {
+   "path": "src/data/categories.ts",
+   "reason": "module-scope-builder",
+   "snippet": "categoryPath(): /categorie/",
+   "line": 9,
+   "count": 1
+  }
+ ],
+ "b": [],
+ "c": [
+  {
+   "path": "src/components/ErrorBoundary.tsx",
+   "reason": "class-component",
+   "snippet": "Something went wrong",
+   "line": 32
+  },
+  {
+   "path": "src/components/ErrorBoundary.tsx",
+   "reason": "class-component",
+   "snippet": "An unexpected error occurred. Try refreshing the page.",
+   "line": 34
+  },
+  {
+   "path": "src/components/ErrorBoundary.tsx",
+   "reason": "class-component",
+   "snippet": "Reload",
+   "line": 45
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.tagline",
+   "line": 15
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.shop",
+   "line": 18
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.info",
+   "line": 30
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.cod",
+   "line": 33
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.delivery",
+   "line": 34
+  },
+  {
+   "path": "src/components/Footer.tsx",
+   "reason": "unclassified-token",
+   "snippet": "footer.rights",
+   "line": 39
+  },
+  {
+   "path": "src/components/Header.tsx",
+   "reason": "unclassified-token",
+   "snippet": "Brand",
+   "line": 19
+  },
+  {
+   "path": "src/components/MotionReveal.tsx",
+   "reason": "unclassified-token",
+   "snippet": "-80px",
+   "line": 19
+  },
+  {
+   "path": "src/components/ProductMore.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.more",
+   "line": 19
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.quality.title",
+   "line": 10
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.quality.text",
+   "line": 10
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.support.title",
+   "line": 14
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.support.text",
+   "line": 14
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.payment.title",
+   "line": 18
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.payment.text",
+   "line": 18
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.satisfaction.title",
+   "line": 22
+  },
+  {
+   "path": "src/components/TrustBadges.tsx",
+   "reason": "unclassified-token",
+   "snippet": "trust.satisfaction.text",
+   "line": 22
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.gallery.kicker",
+   "line": 21
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.gallery.title",
+   "line": 22
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.reviews.kicker",
+   "line": 41
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.reviews.title",
+   "line": 42
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.cta.title",
+   "line": 67
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.cta.text",
+   "line": 68
+  },
+  {
+   "path": "src/components/home/Closing.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.cta.button",
+   "line": 71
+  },
+  {
+   "path": "src/components/home/CollectionRows.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.intro.text",
+   "line": 12
+  },
+  {
+   "path": "src/components/home/CollectionRows.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.collection.kicker",
+   "line": 65
+  },
+  {
+   "path": "src/components/home/CollectionRows.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.collection.title",
+   "line": 66
+  },
+  {
+   "path": "src/components/home/HeroMasthead.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.hero.title",
+   "line": 26
+  },
+  {
+   "path": "src/components/home/HeroMasthead.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.hero.kicker",
+   "line": 35
+  },
+  {
+   "path": "src/components/home/HeroMasthead.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.hero.subtitle",
+   "line": 56
+  },
+  {
+   "path": "src/components/home/HeroMasthead.tsx",
+   "reason": "unclassified-token",
+   "snippet": "--hp",
+   "line": 87
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.approach.kicker",
+   "line": 20
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.approach.title",
+   "line": 21
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.approach.text",
+   "line": 22
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.ritual.kicker",
+   "line": 65
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.ritual.title",
+   "line": 66
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.break.title",
+   "line": 114
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.break.text",
+   "line": 115
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.botanical.kicker",
+   "line": 127
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.botanical.title",
+   "line": 128
+  },
+  {
+   "path": "src/components/home/Story.tsx",
+   "reason": "unclassified-token",
+   "snippet": "home.botanical.text",
+   "line": 129
+  },
+  {
+   "path": "src/lib/chantan-ai.ts",
+   "reason": "excluded-dir-text",
+   "snippet": "AI request failed ()",
+   "line": 94
+  },
+  {
+   "path": "src/lib/chantan-media.ts",
+   "reason": "error-text",
+   "snippet": "Could not read the file.",
+   "line": 72
+  },
+  {
+   "path": "src/lib/chantan-media.ts",
+   "reason": "error-text",
+   "snippet": "Cancelled.",
+   "line": 105
+  },
+  {
+   "path": "src/lib/chantan-media.ts",
+   "reason": "error-text",
+   "snippet": "The video is taking too long — try videoStatus(jobId) later.",
+   "line": 124
+  },
+  {
+   "path": "src/lib/chantan-media.ts",
+   "reason": "error-text",
+   "snippet": "Please use an MP4 or MOV video (the normal phone camera format). Screen recordi…",
+   "line": 200
+  },
+  {
+   "path": "src/lib/chantan-media.ts",
+   "reason": "error-text",
+   "snippet": "Cancelled.",
+   "line": 205
+  },
+  {
+   "path": "src/pages/CategoryPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "cat.kicker",
+   "line": 21
+  },
+  {
+   "path": "src/pages/CategoryPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "cat.empty",
+   "line": 28
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.error.fields",
+   "line": 37
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.error.stock",
+   "line": 51
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.error.generic",
+   "line": 51
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.error.generic",
+   "line": 62
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.success.title",
+   "line": 73
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.success.text",
+   "line": 74
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.success.back",
+   "line": 75
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.title",
+   "line": 86
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.subtitle",
+   "line": 87
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.name",
+   "line": 90
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.namePh",
+   "line": 91
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.phone",
+   "line": 94
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.phonePh",
+   "line": 95
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.address",
+   "line": 98
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.addressPh",
+   "line": 99
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.quantity",
+   "line": 102
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.submit",
+   "line": 111
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.cod",
+   "line": 113
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.unit",
+   "line": 127
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.quantity",
+   "line": 128
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.delivery",
+   "line": 129
+  },
+  {
+   "path": "src/pages/Checkout.tsx",
+   "reason": "unclassified-token",
+   "snippet": "checkout.total",
+   "line": 131
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.back",
+   "line": 45
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.outOfStock",
+   "line": 68
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.lowStock",
+   "line": 68
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.inStock",
+   "line": 68
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.outOfStock",
+   "line": 72
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.buy",
+   "line": 75
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.description",
+   "line": 86
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.actives",
+   "line": 90
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.usage",
+   "line": 101
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.benefits",
+   "line": 112
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.results",
+   "line": 123
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.before",
+   "line": 125
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.after",
+   "line": 125
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.precautions",
+   "line": 135
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.reviews",
+   "line": 143
+  },
+  {
+   "path": "src/pages/ProductPage.tsx",
+   "reason": "unclassified-token",
+   "snippet": "product.sec.faq",
+   "line": 155
+  },
+  {
+   "path": "index.html",
+   "reason": "tab-title",
+   "snippet": "<title>VITASPARTA — Soins cosmétiques &amp; compléments au Maroc</title>"
+  },
+  {
+   "path": "src/",
+   "reason": "db-content",
+   "snippet": "tables read by the app: products, orders, site_texts",
+   "count": 3
+  },
+  {
+   "path": "supabase/functions/_shared/cors.ts",
+   "reason": "server-messages",
+   "snippet": "15 text(s) across 2 edge function file(s)",
+   "count": 15
+  },
+  {
+   "path": "src/",
+   "reason": "date-locale",
+   "snippet": "dates formatted for \"fr-FR\" only (1 place)",
+   "count": 1
+  }
+ ]
+}
